@@ -52,8 +52,8 @@ TechStock/
 │   └── ProdutoDAO.cs       # Operações SQL (Listar, Inserir, Atualizar, AtualizarEstoque, Excluir)
 ├── Models/
 │   └── Produto.cs          # Modelo de produto
-└── Instalador/
-    └── TechStock_Setup.exe # Instalador pronto para Windows
+└── docs/
+    └── techstock-tela-principal.png # Captura da tela principal
 ```
 
 ---
@@ -63,7 +63,7 @@ TechStock/
 Se você quer apenas **instalar e usar** o TechStock no Windows (sem precisar abrir o Visual Studio nem compilar):
 
 1. Garanta que o **MySQL** do **XAMPP** esteja ligado e que o script **`Banco_de_Dados.sql`** já tenha sido executado (veja a seção *"Como Executar pelo Código-Fonte"*, passos 1 e 2).
-2. Abra a pasta **`Instalador/`** e dê dois cliques em **`TechStock_Setup.exe`**.
+2. Baixe o instalador **`TechStock_Setup.exe`** na [release v1.0.0](https://github.com/ghigames10-png/TechStock/releases/tag/v1.0.0) e dê dois cliques nele.
 3. Avance pelo assistente de instalação *(funciona mesmo sem permissão de Administrador e cria os atalhos na Área de Trabalho e no Menu Iniciar)*.
 4. Ao concluir, abra o **TechStock** pelo atalho criado.
 
@@ -118,6 +118,6 @@ Caso faça alterações no código C# e precise atualizar o instalador:
 
 2. Abra o **Inno Setup** (gratuito para Windows).
 3. Abra o arquivo **`TechStock_Installer.iss`** e clique em **Build → Compile** (ou **Ctrl + F9**).
-4. O instalador atualizado **`TechStock_Setup.exe`** será gerado dentro da pasta **`Instalador\`**.
+4. O instalador atualizado **`TechStock_Setup.exe`** será gerado na pasta de saída definida no script do Inno Setup.
 
 > **Observação:** O instalador instala o sistema TechStock e cria os atalhos no Windows, mas o computador ainda precisa do **MySQL (XAMPP)** rodando e do banco criado pelo script **`Banco_de_Dados.sql`** para o sistema funcionar.
